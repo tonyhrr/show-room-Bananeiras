@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showroom Bananeiras | Oportunidade de Patrocínio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#111111',
+                            light: '#f8f9fa',
+                            gold: '#d4af37',
+                            orange: '#f97316',
+                            blue: '#0ea5e9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav {
+            background: rgba(17, 17, 17, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(17, 17, 17, 0.6), rgba(17, 17, 17, 0.95)),
+                        url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+            border-color: #d4af37;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="logo ildo.png" alt="Logo Ildo Imóveis" class="w-12 h-12 object-contain rounded-full">
+                    <span class="font-serif font-bold text-xl tracking-wider text-white">ILDO <span class="text-brand-orange">IMÓVEIS</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#evento" class="text-gray-300 hover:text-brand-gold transition text-sm uppercase tracking-wider font-semibold">O Evento</a>
+                    <a href="#espaco" class="text-gray-300 hover:text-brand-gold transition text-sm uppercase tracking-wider font-semibold">O Espaço</a>
+                    <a href="#patrocinio" class="text-gray-300 hover:text-brand-gold transition text-sm uppercase tracking-wider font-semibold">Patrocínio</a>
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="bg-brand-gold text-black px-6 py-2 rounded-full font-bold hover:bg-yellow-500 transition shadow-[0_0_15px_rgba(212,175,55,0.4)]">
+                        Seja um Patrocinador
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-bg min-h-screen flex items-center relative pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center md:text-left">
+            <div class="max-w-3xl reveal active">
+                <p class="text-brand-gold font-bold tracking-[0.2em] uppercase mb-4 text-sm md:text-base">São João de Bananeiras 2026</p>
+                <h1 class="text-5xl md:text-7xl font-serif font-bold leading-tight mb-6 text-white">
+                    O Epicentro de <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-yellow-200">Grandes Negócios</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 font-light leading-relaxed">
+                    Posicione sua marca no Showroom Imobiliário mais exclusivo da região. Onde o público de alto padrão encontra a tradição da melhor festa do Brasil.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="bg-brand-gold text-black text-center px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-500 transition shadow-[0_0_20px_rgba(212,175,55,0.5)] flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-file-signature"></i> Quero Patrocinar
+                    </a>
+                    <a href="https://wa.me/5583996270888?text=Opa%2C%20gostaria%20de%20saber%20mais%20do%20evento!" target="_blank" class="border border-gray-500 text-white text-center px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-black transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-500"></i> Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="evento" class="py-24 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 reveal">
+                    <img src="são joao.png" alt="O Melhor São João de Nossas Vidas" class="rounded-2xl shadow-2xl border border-gray-800 w-full object-cover h-[500px]">
+                </div>
+                <div class="order-1 lg:order-2 reveal">
+                    <h2 class="text-brand-gold font-bold tracking-[0.2em] uppercase mb-2 text-sm">A Força do Evento</h2>
+                    <h3 class="text-4xl md:text-5xl font-serif font-bold mb-6">O Melhor São João de Nossas Vidas</h3>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Bananeiras se transformou no destino número um de investidores e famílias de alto padrão durante os festejos juninos. Com ocupação hoteleira de 100% e um espaço de mais de 41 mil metros quadrados, o evento é um fenômeno cultural e comercial.
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Atrações gigantescas garantem um fluxo constante de um público altamente qualificado, pronto para consumir e investir.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="border-l-2 border-brand-gold pl-4">
+                            <p class="text-3xl font-bold text-white mb-1">100%</p>
+                            <p class="text-sm text-gray-500 uppercase tracking-wider">Ocupação</p>
+                        </div>
+                        <div class="border-l-2 border-brand-gold pl-4">
+                            <p class="text-3xl font-bold text-white mb-1">41k m²</p>
+                            <p class="text-sm text-gray-500 uppercase tracking-wider">Área do Evento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20 text-center reveal">
+                <p class="text-gray-500 uppercase tracking-widest text-sm mb-6">Palco de Grandes Estrelas</p>
+                <div class="flex flex-wrap justify-center gap-4 text-xl md:text-2xl font-serif text-gray-300">
+                    <span class="px-4 py-2 border border-gray-800 rounded-full bg-gray-900">Luan Santana</span>
+                    <span class="px-4 py-2 border border-gray-800 rounded-full bg-gray-900">Leonardo</span>
+                    <span class="px-4 py-2 border border-gray-800 rounded-full bg-gray-900">Flávio José</span>
+                    <span class="px-4 py-2 border border-gray-800 rounded-full bg-gray-900">Bruno & Marrone</span>
+                    <span class="px-4 py-2 border border-gray-800 rounded-full bg-gray-900">Xand Avião</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="espaco" class="py-24 bg-[#111111] border-y border-gray-800 relative">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-gold rounded-full mix-blend-multiply filter blur-[128px] opacity-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-brand-gold font-bold tracking-[0.2em] uppercase mb-2 text-sm">Vitrine de Alto Padrão</h2>
+                <h3 class="text-4xl md:text-5xl font-serif font-bold">O Espaço de Contemplação</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20 items-center">
+                <div class="reveal">
+                    <h4 class="text-2xl font-bold mb-4 text-white">Networking & Imersão</h4>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Um ambiente projetado para conforto absoluto. Equipado com maquetes, apresentações visuais e lounges exclusivos, o Showroom Ildo Imóveis é o ponto de encontro perfeito para gerar leads quentes.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-gray-300">
+                            <i class="fa-solid fa-check text-brand-gold mt-1"></i>
+                            <span>Atendimento premium durante todo o evento.</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-300">
+                            <i class="fa-solid fa-check text-brand-gold mt-1"></i>
+                            <span>Ambiente climatizado e propício para fechamento de negócios.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="reveal">
+                    <div class="relative rounded-2xl overflow-hidden border-2 border-gray-800">
+                        <img src="projeto exclusivo.png" alt="Projeto Imersivo Exclusivo" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
+                            <p class="text-white font-serif italic">Projeto Imersivo Exclusivo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 reveal bg-gray-900 rounded-3xl p-8 md:p-12 border border-gray-800">
+                <div class="text-center mb-10">
+                    <h4 class="text-3xl font-serif font-bold mb-4">Sua Marca em Evidência Máxima</h4>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Gigantescos painéis externos garantem que todo o público que circula pela área mais nobre da cidade e do evento veja sua marca.</p>
+                </div>
+                <div class="w-full h-[400px] rounded-xl overflow-hidden border border-gray-700 relative">
+                    <img src="show room.jpg" alt="Sua Marca em Evidência Máxima" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <div class="bg-black/80 backdrop-blur-sm px-8 py-4 rounded-full border border-brand-gold text-brand-gold font-bold uppercase tracking-widest text-sm">
+                            Visualização Real do Espaço Publicitário
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="patrocinio" class="py-24 bg-[#0a0a0a] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-brand-gold font-bold tracking-[0.2em] uppercase mb-2 text-sm">Invista Agora</h2>
+                <h3 class="text-4xl md:text-5xl font-serif font-bold mb-4">Níveis de Patrocínio</h3>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">Escolha a cota ideal para o tamanho da sua ambição. Vagas limitadas para garantir exclusividade e destaque máximo.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                
+                <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 flex flex-col card-hover reveal" style="border-top: 4px solid #cd7f32;">
+                    <div class="mb-8">
+                        <h4 class="text-2xl font-serif font-bold mb-2" style="color: #cd7f32;">Bronze</h4>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-400 text-lg">R$</span>
+                            <span class="text-4xl font-bold text-white">1.500</span>
+                            <span class="text-gray-400">,00</span>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <span>Logo no painel de patrocinadores geral.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <span>Menção nas redes sociais do espaço.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="mt-8 w-full block text-center py-3 px-4 bg-gray-800 hover:bg-gray-700 text-white font-bold rounded-lg transition border border-gray-700">
+                        Selecionar Bronze
+                    </a>
+                </div>
+
+                <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 flex flex-col card-hover reveal relative transform md:-translate-y-4 shadow-2xl" style="border-top: 4px solid #c0c0c0; background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(17,17,17,1) 100%);">
+                    <div class="absolute top-0 right-0 bg-gray-700 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-bl-lg rounded-tr-xl">
+                        Popular
+                    </div>
+                    <div class="mb-8">
+                        <h4 class="text-2xl font-serif font-bold mb-2" style="color: #c0c0c0;">Prata</h4>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-gray-400 text-lg">R$</span>
+                            <span class="text-4xl font-bold text-white">3.000</span>
+                            <span class="text-gray-400">,00</span>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <span class="font-semibold text-white">Logo em destaque no showroom.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <span>Espaços dedicados de publicidade em telas menores.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                <span>Benefícios do nível Bronze.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="mt-8 w-full block text-center py-3 px-4 text-black font-bold rounded-lg transition" style="background-color: #c0c0c0;">
+                        Selecionar Prata
+                    </a>
+                </div>
+
+                <div class="bg-gray-900 rounded-2xl p-8 border border-brand-gold flex flex-col card-hover reveal shadow-[0_0_30px_rgba(212,175,55,0.15)]" style="background: linear-gradient(180deg, rgba(212,175,55,0.1) 0%, rgba(17,17,17,1) 100%);">
+                    <div class="mb-8">
+                        <h4 class="text-2xl font-serif font-bold mb-2 text-brand-gold">Ouro</h4>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-brand-gold text-lg">R$</span>
+                            <span class="text-4xl font-bold text-white">4.000</span>
+                            <span class="text-brand-gold">,00</span>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-crown text-brand-gold mt-1"></i>
+                                <span class="font-bold text-white">Localização Prime da sua logo.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-crown text-brand-gold mt-1"></i>
+                                <span class="font-bold text-white">Outdoor na entrada da cidade.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-crown text-brand-gold mt-1"></i>
+                                <span>Mais espaço de divulgação exclusivo no evento.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-crown text-brand-gold mt-1"></i>
+                                <span>Cotação preferencial para ativação de marca.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="mt-8 w-full block text-center py-3 px-4 bg-brand-gold hover:bg-yellow-500 text-black font-bold rounded-lg transition shadow-lg">
+                        Selecionar Ouro
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <img src="logo ildo.png" alt="Logo Ildo Imóveis" class="w-12 h-12 object-contain rounded-full">
+                        <span class="font-serif font-bold text-3xl tracking-wider text-white">ILDO <span class="text-brand-orange">IMÓVEIS</span></span>
+                    </div>
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Transformando o mercado imobiliário do Brejo Paraibano com excelência, exclusividade e confiança.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/ildocorretordeimoveis/" target="_blank" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-700 flex items-center justify-center text-white hover:bg-brand-gold hover:border-brand-gold hover:text-black transition">
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://ildoimoveis.com.br/" target="_blank" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-700 flex items-center justify-center text-white hover:bg-brand-gold hover:border-brand-gold hover:text-black transition">
+                            <i class="fa-solid fa-globe text-xl"></i>
+                        </a>
+                        <a href="https://wa.me/5583996270888?text=Opa%2C%20gostaria%20de%20saber%20mais%20do%20evento!" target="_blank" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-700 flex items-center justify-center text-white hover:bg-green-500 hover:border-green-500 hover:text-white transition">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800 text-center">
+                    <h4 class="text-2xl font-bold mb-4 text-white">Pronto para dar o próximo passo?</h4>
+                    <p class="text-gray-400 mb-8">As vagas são limitadas. Preencha o formulário e garanta o espaço da sua marca no maior evento do ano.</p>
+                    <a href="https://forms.gle/QiMhaPwavEjDmySt7" target="_blank" class="inline-block bg-brand-gold text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-500 transition shadow-[0_0_20px_rgba(212,175,55,0.4)] w-full sm:w-auto">
+                        <i class="fa-solid fa-arrow-right mr-2"></i> Preencher Formulário de Inscrição
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-16 pt-8 border-t border-gray-900 text-center text-gray-600 text-sm">
+                <p>&copy; 2026 Ildo Imóveis. Todos os direitos reservados. Showroom Bananeiras.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5583996270888?text=Opa%2C%20gostaria%20de%20saber%20mais%20do%20evento!" target="_blank" class="fixed bottom-8 right-8 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_10px_25px_rgba(34,197,94,0.5)] hover:scale-110 hover:bg-green-400 transition-all duration-300">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+                nav.style.background = 'rgba(17, 17, 17, 0.95)';
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.style.background = 'rgba(17, 17, 17, 0.8)';
+            }
+        });
+    </script>
+
+</body>
+</html>
